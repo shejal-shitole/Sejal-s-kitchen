@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .h1{
+            font-size: 50px;
+            text-align: center;
+            background-color:#e2e7e6;
+            margin-top: 0px;
+            
+        }
+        .food-gallery{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            background-color: #e2e7e6;
+        }
+
+        /* .box{
+           height: 400px;
+           width:23%;
+           background-color: white;
+           padding: 20px 0px 15px;
+           margin-top: 15px;
+        } */
+         .box{
+            height: 400px;
+            width:23%;
+            background-color: white;
+            padding: 20px 0px 15px;
+            margin-top: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .box:hover{
+            transform: scale(1.05);
+        }
+
+        .box-img{
+            height: 300px;
+            background-size: cover;
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+        }
+        .box-content{
+           margin-left: 1rem;
+           margin-right: 1rem;
+        }
+
+    </style>
+</head>
+<body>
+    <h1 class="h1">Non-Veg Starters</h1>
+    <div class="food-gallery">
+        <div class="box">
+            <div class="box-content">
+                <h2>Chicken 65</h2>
+                <div class="box-img" style="background-image: url('image/chicken 65.jpg');"></div>
+            </div>
+        </div>
+
+         <div class="box">
+            <div class="box-content">
+                <h2>Chicken Ghee Roast</h2>
+                <div class="box-img" style="background-image: url('image/Chicken Ghee Roast.jpg');"></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="box-content">
+                <h2>Chicken Nuggets</h2>
+                <div class="box-img" style="background-image: url('image/Chicken Nuggets.jpg');"></div>
+            </div>
+        </div>
+
+       <div class="box">
+    <div class="box-content">
+        <h2>Chicken-Majestic</h2>
+        <div class="box-img" style="background-image: url('image/Chicken-Majestic.jpg');"></div>
+        </div>
+    </div>
+                      
+       
+        <div class="box"> 
+            <div class="box-content">
+                <h2>Chicken-Manchurian</h2>
+                <div class="box-img" style="background-image: url('image/Chicken-Manchurian.jpg');"></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="box-content">
+                <h2>Chicken-Patties</h2>
+                <div class="box-img" style="background-image: url('image/chicken-patties.jpg');"></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="box-content">
+                <h2>Chicken_Lollipop</h2>
+                <div class="box-img" style="background-image: url('image/chicken_lollipop.jpg');"></div>
+            </div>  
+        </div>
+
+        <div class="box">
+            <div class="box-content">
+                <h2>Chilli-Chicken</h2>
+                <div class="box-img" style="background-image: url('image/chilli-chicken.jpg');"></div>
+            </div>  
+        </div>
+                                    
+        <div class="box">
+            <div class="box-content">
+                <h2>Crispy Chicken Strips</h2>
+                <div class="box-img" style="background-image: url('image/Crispy Chicken  Strips.jpg');"></div>
+            </div>
+        </div>
+                        
+        <div class="box">
+            <div class="box-content">
+                <h2>Crispy Chicken Wings</h2>
+                <div class="box-img" style="background-image: url('image/Crispy Chicken Wings.jpg');"></div>
+            </div>
+        </div>
+                                             
+        <div class="box">
+            <div class="box-content">
+                <h2>Egg 65</h2>
+                <div class="box-img" style="background-image: url('image/Egg 65.jpg');"></div>
+            </div>          
+        </div>
+                                                 
+        <div class="box">
+            <div class="box-content">
+                <h2>KebabsChaat</h2>
+                <div class="box-img" style="background-image: url('image/KebabsChaat.jpg');"></div>
+            </div>      
+        </div>
+                                                     
+        <div class="box">
+            <div class="box-content">
+                <h2>Meatballs</h2>
+                <div class="box-img" style="background-image: url('image/Meatballs.jpg');"></div>
+            </div>
+        </div>
+
+
+        <div class="box">
+            <div class="box-content">
+                <h2>Tandoori-Chicken</h2>
+                <div class="box-img" style="background-image: url('image/Tandoori-Chicken.jpg');"></div>
+            </div>
+
+        </div>
+
+        <div class="box">
+            <div class="box-content">
+                <h2>Egg Ghee Roast</h2>
+                <div class="box-img" style="background-image: url('image/Egg Ghee Roast.jpg');"></div>
+            </div>
+        </div>  
+
+        <div class="box">
+            <div class="box-content">
+                <h2>Salt and Pepper Chicken</h2>
+                <div class="box-img" style="background-image: url('image/salt-and-pepper-chicken.jpg');"></div>
+            </div>             
+        </div>
+    </div>
+        <!-- <div class="food-item">
+            <img class="img" src="image/Chicken Ghee Roast.jpg" alt="Chicken Ghee Roast">
+            <a href="#" class="para">Chicken Ghee Roast</a>
+        </div>
+        <div class="food-item">
+            <img class="img" src="image/Chicken Nuggets.jpg" alt="Chicken Nuggets">
+            <a href="#" class="para">Chicken Nuggets</a>
+        </div>
+        <div class="food-item">
+            <img class="img" src="image/Chicken-Majestic.jpg" alt="Chicken-Majestic">
+            <a href="#" class="para">Chicken-Majestic</a>
+        </div>
+        <div class="food-item">
+            <img class="img" src="image/Chicken-Manchurian.jpg" alt="Chicken-Manchurian">
+            <a href="#" class="para">Chicken-Manchurian</a>
+        </div>
+        <div class="food-item">
+            <img class="img" src="image/chicken-patties.jpg" alt="chicken-patties">
+            <a href="#" class="para">Chicken-Patties</a>
+        </div>
+        <div class="food-item">
+            <img class="img" src="image/chicken-patties.jpg" alt="chicken_lollipop">
+            <a href="#" class="para">Chicken_Lollipop</a>
+        </div>
+        <div class="food-item">
+            <img class="img" src="image/chilli-chicken.jpg" alt="chilli-chicken">
+            <a href="#" class="para">Chilli-Chicken</a>
+        </div>
+        <div class="food-item">
+            <img class="img" src="image/Crispy Chicken  Strips.jpg" alt="Crispy Chicken  Strips">
+            <a href="#" class="para">Crispy Chicken Strips</a>
+        </div>
+        <div class="food-item">
+            <img class="img" src="image/Crispy Chicken Wings.jpg" alt="Crispy Chicken Wings">
+            <a href="#" class="para">Crispy Chicken Wings</a>
+        </div>
+        <div class="food-item">
+            <img class="img" src="image/Egg 65.jpg" alt="Egg 65">
+            <a href="#" class="para">Egg 65</a>
+        </div>
+        <div class="food-item">
+            <img class="img" src="image/KebabsChaat.jpg" alt="KebabsChaat">
+            <a href="#" class="para">KebabsChaat</a>
+        </div>
+        <div class="food-item">
+            <img class="img" src="image/Meatballs.jpg" alt="Meatballs">
+            <a href="#" class="para">Meatballs</a>
+        </div>
+        <div class="food-item">
+            <img class="img" src="image/Tandoori-Chicken.jpg" alt="Tandoori-Chicken">
+            <a href="#" class="para">Tandoori-Chicken</a>
+        </div>
+    
+        <div class="food-item">
+        <img class="img" src="image/Egg Ghee Roast.jpg" alt="Egg Ghee Roast">
+        <a href="#" class="para">Egg Ghee Roast</a>
+        </div>
+
+        <div class="food-item">
+        <img class="img" src="image/salt-and-pepper-chicken.jpg" alt="salt-and-pepper-chicken">
+        <a href="#" class="para">Salt and Pepper Chicken</a>
+        </div>
+         -->
+    
+</body>
+</html>

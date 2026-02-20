@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sejal's Kitchen</title>
+    <style>
+        * {
+            font-family: Arial;
+           /* font-size: 20px; Adjusted for readability */
+            margin:0;
+            border: border-box;
+        }
+        .navbar {
+            height: 100px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            background-color: black;
+            justify-content: space-evenly;
+            /* padding: 0 20px; */
+        }
+        .logo-img{
+            height: 100px;
+             width: 150px;  
+
+            /* width: 80px; */
+            object-fit: contain;
+        }
+
+
+        .logo1{
+            /* background-image:url(image/logo.png); */
+            background-size: cover;
+            height: 150px;
+            width: 150px;
+            /* width: 100px; */
+            /* width: 100%; */
+        }
+        .border{
+            border: 1.5px solid transparent;
+        }
+        .border:hover{
+            border: 1.5px solid white;
+        }
+        .heading {
+            color: white;
+            margin-left: 50px;
+            font-size: 20px;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            flex-grow: 1;
+            justify-content: space-evenly;
+        }
+        .nav-links a {
+            margin: 0 20px;
+            color: crimson;
+            text-decoration: none;
+            font-size: 20px;
+            position: relative;
+        }
+        .nav-links a:hover {
+            color: white;
+        }
+        /* Dropdown menu */
+        .dropdown {
+            position: relative;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: black;
+            min-width: 160px;
+            z-index: 1;
+            border-radius: 5px;
+        }
+        .dropdown-content a {
+            color: crimson;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-content a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        .search-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+        .search-bar input {
+            padding: 5px;
+            font-size: 19px;
+            margin-right: 10px;
+        }
+        .search-bar button {
+            padding: 5px 10px;
+            background-color: #f08804;
+            border: none;
+            color: #ffffff;
+            cursor: pointer;
+        }
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden; /* Prevent scrolling */
+        }
+
+        .fullscreen-img {
+            position: fixed;
+            top: 100px;          /* below navbar */
+            left: 0;
+            width: 100%;
+            height: calc(100vh - 100px);  /* full screen minus navbar */
+            object-fit: cover;
+            z-index: -1;
+        }
+
+
+        .content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%); /* Center the text */
+            color: white; /* Text color */
+            text-align: center;
+        }
+
+        .cta-btn {
+            background-color: #f5a623;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+    <div class="navbar">
+        <div class="nav-logo border">
+        <img src="images/logo1.jpg" alt="Logo" class="logo-img">
+    </div>
+
+
+        <p class="heading">Made With Love, Served With Heart...</p>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <div class="dropdown">
+                <a href="#">Menu</a> <!-- Menu link with dropdown -->
+                <div class="dropdown-content">
+                    <a href="Veg Starters.html">Veg Starters</a>
+                    <a href="Non-veg starter.html">Non-Veg Starters</a>
+                    <a href="veg.html">Veg Dishes</a>
+                    <a href="non-veg.html">Non-Veg Dishes</a>
+                </div>
+            </div>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search anything...">
+            <button>Search</button>
+        </div>
+        <img src="image/wel.jpg" class="fullscreen-img" alt="Sejal's Kitchen">
+        <div>Welcome to the Sejal's Kitchen</div>
+    </div>
+</body>
+</html>

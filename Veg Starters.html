@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       
+        .h1{
+            font-size: 50px;
+            text-align: center;
+            background-color:#e2e7e6;
+            margin-top: 0px;
+            
+        }
+        .food-gallery{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            background-color: #e2e7e6;
+        }
+
+        /* .box{
+           height: 400px;
+           width:23%;
+           background-color: white;
+           padding: 20px 0px 15px;
+           margin-top: 15px;
+        } */
+         .box{
+            height: 400px;
+            width:23%;
+            background-color: white;
+            padding: 20px 0px 15px;
+            margin-top: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .box:hover{
+            transform: scale(1.05);
+        }
+
+        .box-img{
+            height: 300px;
+            background-size: cover;
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+        }
+        .box-content{
+           margin-left: 1rem;
+           margin-right: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="h1">Veg Starters</h1>
+
+    <div class="food-gallery">
+        <div class="box ">
+            <div class="box-content">
+                <h2>Crispy Veg Schezwan</h2>
+                <div class="box-img" style="background-image: url('images/crispy veg schezwan.jpg');"></div>
+            </div>          
+        </div>
+        <div class="box ">
+            <div class="box-content">
+                <h2>Garlic Mushroom</h2>
+                <div class="box-img" style="background-image: url('images/garlic mushroom.jpg');"></div>
+            </div>
+        </div>
+        <div class="box ">
+            <div class="box-content">
+                <h2>Manchurian</h2>
+                <div class="box-img" style="background-image: url('images/manchurian.jpg');"></div>
+            </div>
+        </div>
+        <div class="box ">
+            <div class="box-content">
+                <h2>Masala Papad</h2>
+                <div class="box-img" style="background-image: url('images/Masala_Papad.jpg');"></div>
+            </div>
+        </div>
+        <div class="box ">
+            <div class="box-content">
+                <h2>Paneer 65</h2>
+                <div class="box-img" style="background-image: url('images/paneer 65.jpg');"></div>
+            </div>
+        </div>
+        <div class="box ">
+            <div class="box-content">
+                <h2>Paneer Chatpata</h2>
+                <div class="box-img" style="background-image: url('images/paneer chatpata.jpg');"></div>
+            </div>
+        </div><br><br>
+        <div class="box         ">
+            <div class="box-content">
+                <h2>Paneer Chilli</h2>
+                <div class="box-img" style="background-image: url('images/paneer chilli.jpg');"></div>
+            </div>
+        </div>
+        <div class="box         ">
+            <div class="box-content">
+                <h2>Paneer Tikka</h2>
+                <div class="box-img" style="background-image: url('images/Paneer-Tikka.jpg');"></div>
+            </div>
+        </div>
+        <div class="box         ">
+            <div class="box-content">
+                <h2>Paneer Shashlik Sizzler</h2>
+                <div class="box-img" style="background-image: url('images/PANEER_SHASHLIK_SIZZLER.jpg');"></div>
+            </div>
+        </div>
+        <div class="box         ">
+            <div class="box-content">
+                <h2>Schezwan Pan Fried Momos</h2>
+                <div class="box-img" style="background-image: url('images/schezwan pan fried momos.jpeg');"></div>
+            </div>
+        </div>
+        <div class="box         ">
+            <div class="box-content">
+                <h2>Veg-Cutlet</h2>
+                <div class="box-img" style="background-image: url('images/Veg-Cutlet.jpg');"></div>
+            </div>
+        </div>
+        <div class="box         ">
+            <div class="box-content">
+                <h2>Veg Kabab</h2>
+                <div class="box-img" style="background-image: url('images/Veg Kabab.jpg');"></div>
+            </div>
+    </div>
+</body>
+</html>
